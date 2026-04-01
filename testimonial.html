@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="testimonial.css">
+    <script src="https://kit.fontawesome.com/84a2ef95c3.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav>
+    <!-- Logo -->
+    <div class="logo">D' R✿UGE</div>
+
+     <!-- Menu -->
+    <ul class="nav-links">
+      <li><a href="home.html">Home </a></li>
+      <li><a href="details.html">Details Products</a></li>
+      <li><a href="shop.html">Our shop</a></li>
+      <li><a href="testimonial.html">Testimonial </a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+    <!-- Search -->
+    <div class="search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </nav>
+
+
+   <section class="shop-header">
+    <h1>Testimonial</h1>
+  </section>
+
+
+<section class="testimonial-section hidden">
+    <h3>Testimonial</h3>
+    <h2>Happy Client & New Something</h2>
+
+    <div class="testimonial-content">
+      <img src="images/girls.jpg" alt="Client" class="hidden">
+
+      <div class="testimonial-text hidden">
+        <div class="quote-box">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+        </div>
+        <p>
+          A scelerisque purus semper eget duis at tellus at. Dui ut ornare lectus sit amet est placerat in egestas. In arcu cursus euismod quis viverra nibh. 
+        </p>
+        <div class="signature">C. Zenith</div>
+        <div class="customer">Carryn Zenith<br>Customer</div>
+      </div>
+    </div>
+
+    <div class="testimonial-gallery">
+      <img src="images/kalia.jpg" alt="Client 2" class="hidden">
+      <img src="images/iqra.jpg" alt="Client 3" class="hidden">
+      <img src="images/rr.jpg" alt="Client 4" class="hidden">
+    </div>
+  </section>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    const hiddenElements = document.querySelectorAll('.hidden');
+    hiddenElements.forEach((el) => observer.observe(el));
+  </script>
+    
+
+      <!-- Bottom White Brands Section -->
+  <section class="brands">
+    <marquee><div>CULTURE<br>EST.1998</div></marquee>
+    <marquee><div>ROAST<br>SEATTLE</div></marquee>
+    <marquee><div>RHYTM<br>STUDIO</div></marquee>
+    <marquee><div>BROWN<br>MOUNTAIN</div></marquee>
+    <marquee><div>PAM'S<br>1987</div></marquee>
+    <marquee><div>CULTURE<br>EST.1998</div></marquee>
+ 
+  </section>
+   
+
+  <footer>
+    <!-- Floating Leaves -->
+    <img src="images/pyari.jpg" class="leaf" alt="leaf">
+    <img src="images/red.jpg" class="leaf" alt="leaf">
+    <img src="images/forward.jpg" class="leaf" alt="leaf">
+
+    <div class="footer-content">
+      <div class="footer-logo">D’ <span>✿</span> ROUGE</div>
+      <div class="footer-line"></div>
+      <p>VISIT US ON SOCIAL NETWORK</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fas fa-basketball-ball"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+      </div>
+      <div class="footer-bottom">
+        Drouge with Passion by Rometheme © 2025 All rights reserved
+      </div>
+    </div>
+  </footer>
+   
+
+  
+</body>
+</html>

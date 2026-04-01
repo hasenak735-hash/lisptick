@@ -1,0 +1,349 @@
+* {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+   }
+
+   body {
+       background: #fff;
+   }
+
+   nav {
+       width: 100%;
+       background-color: #cf4d4c;
+       /* same red shade */
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+       padding: 15px 50px;
+       height: 130px;
+   }
+
+   /* Logo */
+   .logo {
+       color: white;
+       font-size: 40px;
+       font-weight: bold;
+       letter-spacing: 2px;
+       font-style: italic;
+   }
+
+   /* Menu */
+   .nav-links {
+       display: flex;
+       gap: 60px;
+       /* spacing between menu items */
+       list-style: none;
+   }
+
+   .nav-links li {
+       position: relative;
+   }
+
+   .nav-links a {
+       text-decoration: none;
+       font-family: Arial, Helvetica, sans-serif;
+       color: white;
+       font-size: 16px;
+       font-weight: 600;
+   }
+
+   .nav-links a:hover {
+       opacity: 0.8;
+   }
+
+   /* Search Icon */
+   .search {
+       font-size: 25px;
+       color: white;
+       cursor: pointer;
+   }
+
+
+   .shop-header {
+      position: relative;
+      background-color: #cf4d4c; /* darker pink */
+      color: #cf4d4c;;
+      text-align: center;
+      height: 400px; /* increased height */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+   
+    }
+
+    .shop-header h1 {
+      font-size: 70px;
+      font-weight: bold;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Wave Effect */
+    .shop-header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'><path fill='%23fff5f5' fill-opacity='1' d='M0,160L48,165.3C96,171,192,181,288,197.3C384,213,480,235,576,250.7C672,267,768,277,864,250.7C960,224,1056,160,1152,149.3C1248,139,1344,181,1392,202.7L1440,224L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z'></path></svg>");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top;
+      z-index: 0;
+    }
+
+    /* Floral Light Overlay */
+    .shop-header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("https://png.pngtree.com/png-vector/20220615/ourmid/pngtree-hand-drawn-floral-leaves-png-image_5159703.png");
+      background-repeat: repeat;
+      background-size: 400px;
+      opacity: 0.12;
+      z-index: 1;
+    }
+
+    
+    .contact-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; /* full page center */
+  
+    }
+
+    .form-container {
+      width: 100%;
+      max-width: 700px;  /* same width as in image */
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .form-container h3 {
+      color: #673c3c;
+      font-size: 40px;
+      font-weight: normal;
+     margin-top: 20px;
+    }
+
+    .form-container h1 {
+      color: #673c3c;
+      margin-top: 20px;
+      font-size: 36px;
+      font-weight: bold;
+  
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    label {
+      text-align: left;
+      font-size: 18px;
+      color: #333;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      font-size: 15px;
+      border: none;
+      outline: none;
+      border-radius: 2px;
+      background: #fce1e1;
+      display: block;
+      border-radius: 15px;
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+      
+
+    }
+
+    textarea {
+      resize: none;
+      height: 150px;
+    }
+
+    button {
+      background: #ff8282;
+      color: #fff;
+      border: none;
+      padding: 16px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      border-radius: 20px;
+    }
+
+    button:hover {
+      background: #ca4747;
+    }
+      
+    
+    .contact-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 50px;
+      max-width: 1200px;
+      margin: 150px auto; /* margin-top diye hai */
+      padding: 20px;
+
+    }
+
+    .map {
+      flex: 1;
+      min-width: 400px;
+      height: 400px;
+    }
+
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .contact-info {
+      flex: 1;
+      color: #7b3f3f;
+    }
+
+    .contact-info h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .contact-info h2 {
+      font-size: 28px;
+      font-weight: normal;
+      margin-bottom: 15px;
+      color: #9b5a5a;
+    }
+
+    .contact-info p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .contact-info h3 {
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .contact-item {
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .contact-item span {
+      margin-right: 10px;
+    }
+
+    footer {
+      background: #7b0303; /* Mehrun color */
+      color: #f3e6e6;
+      text-align: center;
+      position: relative;
+      padding: 180px 20px 80px; /* 👈 height zyada kar di */
+      overflow: hidden;
+      
+    }
+
+    /* Floating leaves */
+    .leaf {
+      position: absolute;
+      width: 100px;
+      opacity: 0.4;
+      animation: float 15s linear infinite;
+    }
+
+    .leaf:nth-child(1) {
+      top: -150px;
+      left: 10%;
+      animation-delay: 0s;
+      animation-duration: 18s;
+    }
+    .leaf:nth-child(2) {
+      top: -200px;
+      left: 40%;
+      animation-delay: 5s;
+      animation-duration: 20s;
+    }
+    .leaf:nth-child(3) {
+      top: -180px;
+      left: 70%;
+      animation-delay: 3s;
+      animation-duration: 22s;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.5;
+      }
+      50% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(800px) rotate(360deg); /* 👈 neeche tak girayenge */
+        opacity: 0;
+      }
+    }
+
+    .footer-content {
+      position: relative;
+      z-index: 1;
+      margin-bottom: 40px;
+    }
+
+    .footer-logo {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .footer-logo span {
+      font-size: 50px;
+      margin: 0 5px;
+    }
+
+    .footer-line {
+      width: 140px;
+      height: 2px;
+      background: #fff;
+      margin: 0 auto 25px;
+    }
+
+    .footer-social {
+      margin: 30px 0;
+    }
+
+    .footer-social a {
+      margin: 0 15px;
+      font-size: 26px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer-social a:hover {
+      color: #e09b9b;
+    }
+
+    .footer-bottom {
+      margin-top: 40px;
+      font-size: 16px;
+      color: #e09b9b;
+    }
